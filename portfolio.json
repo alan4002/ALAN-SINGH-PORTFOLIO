@@ -12,20 +12,20 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate, now pursuing MCA, with web development and database experience, eager to learn, adapt, and contribute to impactful projects.",
+  "intro": "BCA graduate pursuing an MCA with practical experience in Python, JavaScript, SQL, and REST APIs. Skilled in full-stack web development, database management, and version control with Git, alongside introductory cloud fundamentals. Strong problem solver eager to contribute to scalable software engineering and cloud-focused projects.",
   "skills": {
     "Programming": [
       "Python",
-      "Java",
-      "C",
       "JavaScript",
+      "C",
+      "Java",
       "HTML",
       "CSS"
     ],
     "Web": [
-      "Bootstrap",
       "REST APIs",
-      "Responsive design"
+      "Responsive design",
+      "Bootstrap"
     ],
     "Databases": [
       "MySQL",
@@ -33,29 +33,29 @@
     ],
     "Tools": [
       "Git / GitHub",
-      "VS Code",
-      "Postman"
+      "Postman",
+      "VS Code"
     ],
     "Other": [
-      "Firebase",
-      "Cloud fundamentals (introductory)"
+      "Cloud fundamentals (introductory)",
+      "Firebase"
     ],
     "General IT": [
-      "MS Office",
       "Networking basics",
-      "Windows OS"
+      "Windows OS",
+      "MS Office"
     ],
     "Soft skills": [
       "Problem-solving",
-      "Adaptability",
+      "Communication",
       "Collaboration",
-      "Communication"
+      "Adaptability"
     ]
   },
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Responsive app for browsing and purchasing medicines.",
+      "description": "Full-stack web application built with Python, SQL, JavaScript, HTML, CSS, and Bootstrap. Features user authentication, medicine browsing, and a functional shopping cart with responsive design.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Platform to book venues and order products, with an admin panel.",
+      "description": "Web platform developed using Python, SQL, JavaScript, and Bootstrap for venue booking and product orders. Includes a secure admin management panel and responsive user interface.",
       "tech": [
         "Python",
         "SQL",
