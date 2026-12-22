@@ -12,6 +12,12 @@ module.exports = async (req, res) => {
     return res.status(400).json({ error: 'All fields are required' });
   }
 
+  // Block very long or strange input (protects your Gmail from abuse)
+  if ([name, email, message].some(v => typeof v !== 'string') ||
+      name.length > 100 || email.length > 200 || message.length > 5000) {
+    return res.status(400).json({ error: 'Invalid input' });
+  }
+
   // Connect to Gmail using the secret values you will set in Vercel
   const transporter = nodemailer.createTransport({
     service: 'gmail',
