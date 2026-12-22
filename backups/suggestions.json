@@ -1,0 +1,29 @@
+{
+  "note": "Skills seen often in the job descriptions that are not on your portfolio. Advice only.",
+  "suggestions": [
+    {
+      "skill": "Linux",
+      "reason": "Required across DevOps, infrastructure, and quant roles for administration, scripting, and system operations."
+    },
+    {
+      "skill": "Kubernetes & Docker",
+      "reason": "Heavily demanded in cloud engineering and backend roles for managing containerized application workloads."
+    },
+    {
+      "skill": "AWS / GCP",
+      "reason": "Crucial for elevating introductory cloud knowledge into production-level hosting and cloud service management."
+    },
+    {
+      "skill": "LLMs & RAG",
+      "reason": "Frequently required in modern software and GenAI engineering roles to build intelligent search and automated pipelines."
+    },
+    {
+      "skill": "CI/CD Pipelines",
+      "reason": "Automated deployment and testing practices (e.g., Jenkins, GitHub Actions) are vital in modern dev teams."
+    },
+    {
+      "skill": "React",
+      "reason": "Widely sought after for modern full-stack positions requiring component-driven front-end engineering."
+    }
+  ]
+}
