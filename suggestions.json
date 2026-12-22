@@ -1,0 +1,29 @@
+{
+  "note": "Skills seen often in the job descriptions that are not on your portfolio. Advice only.",
+  "suggestions": [
+    {
+      "skill": "Linux",
+      "reason": "Frequently required for cloud operations, infrastructure administration, and quantitative development roles."
+    },
+    {
+      "skill": "Large Language Models (LLMs)",
+      "reason": "Crucial for emerging AI/ML roles focusing on generative AI, prompt engineering, and RAG architectures."
+    },
+    {
+      "skill": "AWS",
+      "reason": "Leading cloud platform needed for deploying scalable web applications and hosting AI/ML pipelines."
+    },
+    {
+      "skill": "Kubernetes",
+      "reason": "Core container orchestration tool highlighted in cloud and DevOps infrastructure job specifications."
+    },
+    {
+      "skill": "CI/CD",
+      "reason": "Essential for modern software delivery, pipeline automation, and production deployments across roles."
+    },
+    {
+      "skill": "React",
+      "reason": "In-demand front-end framework often paired with Python and JavaScript for modern full-stack development."
+    }
+  ]
+}
