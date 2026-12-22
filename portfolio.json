@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student with practical experience in Python, JavaScript, SQL, and REST APIs. Skilled in full-stack development using MySQL, Git, and responsive web design, alongside foundational cloud knowledge. Eager to leverage problem-solving abilities and software engineering foundations to build reliable applications.",
+  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, SQL, and REST APIs. Experienced in full-stack development using MySQL, Git, and responsive web design, along with foundational cloud knowledge. Eager to apply problem-solving and software engineering skills to build reliable applications.",
   "skills": {
     "Programming": [
       "Python",
@@ -55,7 +55,7 @@
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack web application built with Python, SQL, and JavaScript. Features dynamic catalog browsing, secure user login, and an interactive shopping cart with Bootstrap for responsive design and relational database queries for data management.",
+      "description": "Full-stack application built with Python, SQL, and JavaScript. Features dynamic catalog browsing, secure user login, and shopping cart functionality using Bootstrap for responsive design and relational database queries.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Responsive web platform developed using Python, SQL, and JavaScript. Includes venue booking and product ordering workflows supported by relational data handling and an administrative panel for streamlined management.",
+      "description": "Responsive web platform developed using Python, SQL, and JavaScript. Includes venue booking and product ordering workflows supported by relational data handling and an administrative panel for management.",
       "tech": [
         "Python",
         "SQL",

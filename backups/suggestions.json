@@ -3,27 +3,27 @@
   "suggestions": [
     {
       "skill": "Linux",
-      "reason": "Required across DevOps, infrastructure, and quant roles for administration, scripting, and system operations."
+      "reason": "Widely required across cloud, DevOps, and quantitative roles for server and environment management."
     },
     {
-      "skill": "Kubernetes & Docker",
-      "reason": "Heavily demanded in cloud engineering and backend roles for managing containerized application workloads."
+      "skill": "Large Language Models (LLMs)",
+      "reason": "High market demand across AI and full-stack positions for building generative AI applications and RAG."
     },
     {
-      "skill": "AWS / GCP",
-      "reason": "Crucial for elevating introductory cloud knowledge into production-level hosting and cloud service management."
+      "skill": "Kubernetes",
+      "reason": "Standard industry tool for container orchestration and deploying scalable cloud-native applications."
     },
     {
-      "skill": "LLMs & RAG",
-      "reason": "Frequently required in modern software and GenAI engineering roles to build intelligent search and automated pipelines."
+      "skill": "AWS",
+      "reason": "Dominant cloud provider requested for hosting, cloud AI services, and modern backend architectures."
     },
     {
-      "skill": "CI/CD Pipelines",
-      "reason": "Automated deployment and testing practices (e.g., Jenkins, GitHub Actions) are vital in modern dev teams."
+      "skill": "CI/CD",
+      "reason": "Crucial practice for automating software testing and streamlined production deployments."
     },
     {
-      "skill": "React",
-      "reason": "Widely sought after for modern full-stack positions requiring component-driven front-end engineering."
+      "skill": "Terraform",
+      "reason": "Standard Infrastructure as Code tool used to provision and manage modern cloud environments."
     }
   ]
 }
