@@ -148,9 +148,9 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px;ga
 /* TIMELINE with flowing line and pulsing nodes */
 .timeline{list-style:none;position:relative;margin-left:6px}
 .timeline::before{content:"";position:absolute;left:0;top:6px;bottom:20px;width:2px;border-radius:2px;background:linear-gradient(180deg,var(--accent),var(--mid),var(--accent2),var(--accent));background-size:100% 300%;animation:flowv 5s linear infinite}
-.timeline li{position:relative;padding:0 0 34px 28px}
-.timeline li::before{content:"";position:absolute;left:-5px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);animation:pulse 2.6s infinite}
-.timeline li:nth-child(2n)::before{background:var(--accent2);animation-delay:-1.3s}
+.timeline>li{position:relative;padding:0 0 34px 28px}
+.timeline>li::before{content:"";position:absolute;left:-5px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);animation:pulse 2.6s infinite}
+.timeline>li:nth-child(2n)::before{background:var(--accent2);animation-delay:-1.3s}
 @keyframes pulse{0%{box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--accent)}100%{box-shadow:0 0 0 4px var(--bg),0 0 0 20px transparent}}
 .timeline h3{font-size:1.25rem}
 .when{font-size:.9rem;color:var(--muted);font-weight:500;margin:2px 0 8px}
@@ -158,6 +158,12 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px;ga
 .tag{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:var(--accent2);color:var(--on-grad);font:600 .72rem var(--body);vertical-align:middle}
 .cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .cert h3{font-size:1.1rem;margin-bottom:6px}
+.cert-open{display:block;width:100%;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.cert-open .view{display:inline-block;margin-top:10px;color:var(--accent);font-weight:600;font-size:.92rem;text-decoration:underline;text-underline-offset:4px}
+#certBox{margin:auto;width:min(92vw,900px);max-height:92vh;padding:14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
+#certBox::backdrop{background:rgba(0,0,0,.75)}
+#certBox img{display:block;width:100%;max-height:calc(92vh - 90px);object-fit:contain;border-radius:8px}
+#certClose{display:block;margin:0 0 10px auto}
 .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
 .big{font-family:var(--display);font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:700;line-height:1.15;margin-bottom:16px}
 form{display:grid;gap:14px}
@@ -253,11 +259,13 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;back
     <label>Your name <input name="name" required autocomplete="name"></label>
     <label>Your email <input type="email" name="email" required autocomplete="email"></label>
     <label>Message <textarea name="message" required></textarea></label>
-    <button class="btn primary" type="submit">Send by email</button>
-    <p class="note">This opens your email app with the message filled in. Nothing is sent until you press send there.</p>
+    <button class="btn primary" type="submit">Send message</button>
+    <p class="note">Your message is sent straight to my inbox.</p>
   </form>
 </div></section>
 </main>
+
+<dialog id="certBox" aria-label="Certificate"><button class="btn sm" id="certClose" type="button">Close</button><img id="certImg" alt=""></dialog>
 
 <footer><div class="wrap foot">
   <p class="muted" id="copy"></p><nav id="footNav" aria-label="Footer"></nav><div class="socials" id="footSocials"></div>
@@ -415,8 +423,20 @@ if (has(d.education)) { $('eduList').innerHTML = d.education.map(e => `<li${e.cu
 if (has(d.certifications)) {
   $('certGrid').innerHTML = d.certifications.map(c => {
     const inner = `<h3>${esc(c.name)}</h3><p class="muted">${esc(c.issuer)}${has(c.year) ? ' · ' + esc(c.year) : ''}</p>`;
+    if (has(c.image)) return `<div class="card cert"><button type="button" class="cert-open" data-img="${esc(c.image)}" data-name="${esc(c.name)}">${inner}<span class="view">View certificate</span></button></div>`;
     return `<div class="card cert">${has(c.link) ? `<a href="${esc(c.link)}" ${ext} style="text-decoration:none">${inner}</a>` : inner}</div>`;
   }).join(''); show('achievements', 'Certifications');
+
+  /* Click a certificate card to see its photo */
+  const box = $('certBox');
+  $('certGrid').addEventListener('click', e => {
+    const b = e.target.closest('.cert-open'); if (!b) return;
+    $('certImg').src = b.dataset.img;
+    $('certImg').alt = b.dataset.name + ' certificate';
+    box.showModal();
+  });
+  $('certClose').addEventListener('click', () => box.close());
+  box.addEventListener('click', e => { if (e.target === box) box.close(); });
 }
 
 /* Stagger card entrance */
@@ -444,7 +464,7 @@ if (has(d.email)) {
     } catch (err) {
       btn.textContent = 'Failed, try again';
     }
-    setTimeout(() => { btn.disabled = false; btn.textContent = 'Send by email'; }, 3000);
+    setTimeout(() => { btn.disabled = false; btn.textContent = 'Send message'; }, 3000);
   });
 } else $('contact').classList.add('hidden');
 
