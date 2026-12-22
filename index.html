@@ -248,6 +248,8 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;back
 <section id="experience" class="hidden"><div class="wrap reveal"><h2>Experience</h2><ul class="timeline" id="expList"></ul></div></section>
 <section id="education" class="hidden"><div class="wrap reveal"><h2>Education</h2><ul class="timeline" id="eduList"></ul></div></section>
 <section id="achievements" class="hidden"><div class="wrap reveal"><h2>Certifications</h2><div class="cert-grid" id="certGrid"></div></div></section>
+<section id="pet"><div class="wrap reveal spRoom"><h2>Meet Snoopu</h2><div id="spBig" data-act="pet" role="button" tabindex="0" aria-label="Pet Snoopu"></div>
+<button class="btn" data-act="pet">Pet me</button><button class="btn" data-act="treat">Give a treat</button><button class="btn" data-act="trick">Do a trick</button><button class="btn primary" data-act="tour">Take the tour</button><button class="btn" data-act="voice">Voice on / off</button></div></section>
 <section id="contact"><div class="wrap reveal contact-grid">
   <div>
     <h2 style="margin-bottom:16px">Contact</h2>
@@ -442,6 +444,8 @@ if (has(d.certifications)) {
 /* Stagger card entrance */
 document.querySelectorAll('.card').forEach(c => c.style.setProperty('--i', [...c.parentElement.children].indexOf(c)));
 
+show('pet', 'Snoopu');
+
 /* Contact */
 if (has(d.email)) {
   nav.push(['contact', 'Contact']);
@@ -505,6 +509,144 @@ if (!reduce && matchMedia('(pointer:fine)').matches) {
   pw.addEventListener('mouseleave', () => core.style.transform = '');
 }
 }
+</script>
+<!-- Snoopu Bot -->
+<style>
+.spRoom{text-align:center}
+.spRoom h2::after{margin-left:auto;margin-right:auto}
+#spBig{width:min(320px,80vw);margin:0 auto 24px;cursor:pointer;animation:bbFloat 3s ease-in-out infinite}
+#spBig svg{display:block;width:100%;overflow:visible;filter:drop-shadow(0 18px 22px #0007)}
+#spBig.hop{animation:spHop .7s ease-out}
+#spBig.spin{animation:spSpin .9s ease-in-out}
+.spRoom .btn{margin:5px}
+@keyframes spSpin{to{transform:rotateY(720deg)}}
+#bb{position:fixed;left:14px;bottom:14px;z-index:45;display:flex;flex-direction:column;align-items:flex-start;gap:8px;font-family:system-ui,sans-serif}
+#bbTalk{width:min(240px,70vw);background:var(--surface,#fff);color:var(--ink,#111);border:2px solid var(--accent,#0f5c4a);border-radius:18px 18px 18px 4px;padding:12px 14px;font-size:14px;line-height:1.45;box-shadow:0 10px 30px #0005}
+#bbText{min-height:62px;margin:0 0 8px}
+#bbTalk button{font:inherit;font-size:12px;border:1px solid var(--line,#ccc);background:none;color:inherit;border-radius:20px;padding:4px 10px;margin:2px;cursor:pointer}
+#bbBot{width:135px;background:none;border:0;padding:0;cursor:pointer;animation:bbFloat 3s ease-in-out infinite}
+#bbBot svg{display:block;width:100%;overflow:visible}
+#bb.quiet #bbTalk{display:none}
+#bbBot svg{filter:drop-shadow(0 4px 8px #0008)}
+.bbEye{transform-box:fill-box;transform-origin:center;animation:bbBlink 4s infinite}
+.spHead{transform-origin:60px 90px;animation:spTilt 5s ease-in-out infinite}
+.spEarL{transform-origin:28px 40px;animation:spEar 1.8s ease-in-out infinite}
+.spEarR{transform-origin:92px 40px;animation:spEar 1.8s ease-in-out infinite reverse}
+.spTail{transform-origin:88px 118px;animation:spWag .35s ease-in-out infinite alternate}
+.spTongue{transform-box:fill-box;transform-origin:top;transform:scaleY(.3)}
+.talking .spTongue{animation:spPant .25s infinite alternate}
+#bbBot.hop{animation:spHop .7s ease-out}
+.spHeart{position:fixed;pointer-events:none;color:#ff5d8f;font-size:24px;z-index:46;animation:spUp 1.2s ease-out forwards}
+@keyframes bbFloat{50%{transform:translateY(-8px)}}
+@keyframes bbBlink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes spTilt{30%{transform:rotate(7deg)}70%{transform:rotate(-7deg)}}
+@keyframes spEar{50%{transform:rotate(9deg)}}
+@keyframes spWag{from{transform:rotate(-20deg)}to{transform:rotate(30deg)}}
+@keyframes spPant{to{transform:scaleY(1.2)}}
+@keyframes spHop{35%{transform:translateY(-42px) scale(.95,1.08)}70%{transform:translateY(0) scale(1.08,.92)}}
+@keyframes spUp{to{opacity:0;transform:translateY(-90px) scale(1.5)}}
+@media (prefers-reduced-motion:reduce){#bb *{animation:none!important}}
+</style>
+<div id="bb">
+  <div id="bbTalk">
+    <p id="bbText" aria-live="polite"></p>
+    <button data-q="Who is Alan?">Who is Alan?</button><button data-q="Is Alan good?">Is Alan good?</button><button data-q="Can I hire Alan?">Can I hire Alan?</button>
+    <button id="bbSound">Sound off</button><button id="bbHide">Hide</button>
+  </div>
+  <button id="bbBot" aria-label="Talk to Snoopu Bot">
+    <svg viewBox="0 0 120 140" aria-hidden="true"><defs><radialGradient id="gW" cx=".45" cy=".35" r=".75"><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#cfc8bd"/></radialGradient><radialGradient id="gK" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#453c3e"/><stop offset="1" stop-color="#0b0a0b"/></radialGradient><radialGradient id="gE" cx=".5" cy=".65" r=".6"><stop offset="0" stop-color="#6b3b1f"/><stop offset=".75" stop-color="#140b08"/></radialGradient><filter id="fur" x="-25%" y="-25%" width="150%" height="150%"><feTurbulence baseFrequency=".22" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g class="spTail"><g filter="url(#fur)"><ellipse cx="94" cy="108" rx="8" ry="14" fill="url(#gW)"/><circle cx="102" cy="108" r="5" fill="url(#gW)"/><circle cx="100" cy="117" r="5" fill="url(#gW)"/><circle cx="95" cy="122" r="5" fill="url(#gW)"/><circle cx="90" cy="120" r="5" fill="url(#gW)"/><circle cx="86" cy="113" r="5" fill="url(#gW)"/><circle cx="86" cy="103" r="5" fill="url(#gW)"/><circle cx="90" cy="96" r="5" fill="url(#gW)"/><circle cx="95" cy="94" r="5" fill="url(#gW)"/><circle cx="100" cy="99" r="5" fill="url(#gW)"/></g></g><g filter="url(#fur)"><ellipse cx="60" cy="113" rx="29" ry="21" fill="url(#gW)"/><circle cx="89" cy="113" r="7" fill="url(#gW)"/><circle cx="87" cy="120" r="7" fill="url(#gW)"/><circle cx="82" cy="126" r="7" fill="url(#gW)"/><circle cx="75" cy="131" r="7" fill="url(#gW)"/><circle cx="65" cy="134" r="7" fill="url(#gW)"/><circle cx="55" cy="134" r="7" fill="url(#gW)"/><circle cx="46" cy="131" r="7" fill="url(#gW)"/><circle cx="38" cy="126" r="7" fill="url(#gW)"/><circle cx="33" cy="120" r="7" fill="url(#gW)"/><circle cx="31" cy="113" r="7" fill="url(#gW)"/><circle cx="33" cy="106" r="7" fill="url(#gW)"/><circle cx="38" cy="100" r="7" fill="url(#gW)"/><circle cx="45" cy="95" r="7" fill="url(#gW)"/><circle cx="55" cy="92" r="7" fill="url(#gW)"/><circle cx="65" cy="92" r="7" fill="url(#gW)"/><circle cx="74" cy="95" r="7" fill="url(#gW)"/><circle cx="82" cy="99" r="7" fill="url(#gW)"/><circle cx="87" cy="106" r="7" fill="url(#gW)"/></g><g filter="url(#fur)"><ellipse cx="44" cy="132" rx="10" ry="6" fill="url(#gW)"/><circle cx="54" cy="132" r="4" fill="url(#gW)"/><circle cx="51" cy="136" r="4" fill="url(#gW)"/><circle cx="44" cy="138" r="4" fill="url(#gW)"/><circle cx="37" cy="136" r="4" fill="url(#gW)"/><circle cx="34" cy="132" r="4" fill="url(#gW)"/><circle cx="37" cy="128" r="4" fill="url(#gW)"/><circle cx="44" cy="126" r="4" fill="url(#gW)"/><circle cx="51" cy="128" r="4" fill="url(#gW)"/></g><g filter="url(#fur)"><ellipse cx="76" cy="132" rx="10" ry="6" fill="url(#gW)"/><circle cx="86" cy="132" r="4" fill="url(#gW)"/><circle cx="83" cy="136" r="4" fill="url(#gW)"/><circle cx="76" cy="138" r="4" fill="url(#gW)"/><circle cx="69" cy="136" r="4" fill="url(#gW)"/><circle cx="66" cy="132" r="4" fill="url(#gW)"/><circle cx="69" cy="128" r="4" fill="url(#gW)"/><circle cx="76" cy="126" r="4" fill="url(#gW)"/><circle cx="83" cy="128" r="4" fill="url(#gW)"/></g><g class="spHead"><g class="spEarL"><g filter="url(#fur)"><ellipse cx="21" cy="66" rx="12" ry="28" fill="url(#gK)"/><circle cx="33" cy="66" r="5" fill="url(#gK)"/><circle cx="32" cy="77" r="5" fill="url(#gK)"/><circle cx="29" cy="86" r="5" fill="url(#gK)"/><circle cx="26" cy="92" r="5" fill="url(#gK)"/><circle cx="21" cy="94" r="5" fill="url(#gK)"/><circle cx="16" cy="92" r="5" fill="url(#gK)"/><circle cx="13" cy="86" r="5" fill="url(#gK)"/><circle cx="10" cy="77" r="5" fill="url(#gK)"/><circle cx="9" cy="66" r="5" fill="url(#gK)"/><circle cx="10" cy="55" r="5" fill="url(#gK)"/><circle cx="13" cy="46" r="5" fill="url(#gK)"/><circle cx="16" cy="40" r="5" fill="url(#gK)"/><circle cx="21" cy="38" r="5" fill="url(#gK)"/><circle cx="26" cy="40" r="5" fill="url(#gK)"/><circle cx="29" cy="46" r="5" fill="url(#gK)"/><circle cx="32" cy="55" r="5" fill="url(#gK)"/></g></g><g class="spEarR"><g filter="url(#fur)"><ellipse cx="99" cy="66" rx="12" ry="28" fill="url(#gK)"/><circle cx="111" cy="66" r="5" fill="url(#gK)"/><circle cx="110" cy="77" r="5" fill="url(#gK)"/><circle cx="107" cy="86" r="5" fill="url(#gK)"/><circle cx="104" cy="92" r="5" fill="url(#gK)"/><circle cx="99" cy="94" r="5" fill="url(#gK)"/><circle cx="94" cy="92" r="5" fill="url(#gK)"/><circle cx="91" cy="86" r="5" fill="url(#gK)"/><circle cx="88" cy="77" r="5" fill="url(#gK)"/><circle cx="87" cy="66" r="5" fill="url(#gK)"/><circle cx="88" cy="55" r="5" fill="url(#gK)"/><circle cx="91" cy="46" r="5" fill="url(#gK)"/><circle cx="94" cy="40" r="5" fill="url(#gK)"/><circle cx="99" cy="38" r="5" fill="url(#gK)"/><circle cx="104" cy="40" r="5" fill="url(#gK)"/><circle cx="107" cy="46" r="5" fill="url(#gK)"/><circle cx="110" cy="55" r="5" fill="url(#gK)"/></g></g><g filter="url(#fur)"><ellipse cx="60" cy="52" rx="35" ry="36" fill="url(#gW)"/><circle cx="95" cy="52" r="7" fill="url(#gW)"/><circle cx="94" cy="61" r="7" fill="url(#gW)"/><circle cx="90" cy="70" r="7" fill="url(#gW)"/><circle cx="85" cy="77" r="7" fill="url(#gW)"/><circle cx="78" cy="83" r="7" fill="url(#gW)"/><circle cx="69" cy="87" r="7" fill="url(#gW)"/><circle cx="60" cy="88" r="7" fill="url(#gW)"/><circle cx="51" cy="87" r="7" fill="url(#gW)"/><circle cx="43" cy="83" r="7" fill="url(#gW)"/><circle cx="35" cy="77" r="7" fill="url(#gW)"/><circle cx="30" cy="70" r="7" fill="url(#gW)"/><circle cx="26" cy="61" r="7" fill="url(#gW)"/><circle cx="25" cy="52" r="7" fill="url(#gW)"/><circle cx="26" cy="43" r="7" fill="url(#gW)"/><circle cx="30" cy="34" r="7" fill="url(#gW)"/><circle cx="35" cy="27" r="7" fill="url(#gW)"/><circle cx="42" cy="21" r="7" fill="url(#gW)"/><circle cx="51" cy="17" r="7" fill="url(#gW)"/><circle cx="60" cy="16" r="7" fill="url(#gW)"/><circle cx="69" cy="17" r="7" fill="url(#gW)"/><circle cx="77" cy="21" r="7" fill="url(#gW)"/><circle cx="85" cy="27" r="7" fill="url(#gW)"/><circle cx="90" cy="34" r="7" fill="url(#gW)"/><circle cx="94" cy="43" r="7" fill="url(#gW)"/></g><g filter="url(#fur)"><ellipse cx="60" cy="20" rx="13" ry="8" fill="url(#gW)"/><circle cx="73" cy="20" r="5" fill="url(#gW)"/><circle cx="71" cy="25" r="5" fill="url(#gW)"/><circle cx="64" cy="28" r="5" fill="url(#gW)"/><circle cx="56" cy="28" r="5" fill="url(#gW)"/><circle cx="49" cy="25" r="5" fill="url(#gW)"/><circle cx="47" cy="20" r="5" fill="url(#gW)"/><circle cx="49" cy="15" r="5" fill="url(#gW)"/><circle cx="56" cy="12" r="5" fill="url(#gW)"/><circle cx="64" cy="12" r="5" fill="url(#gW)"/><circle cx="71" cy="15" r="5" fill="url(#gW)"/></g><g id="bbEyes"><g class="bbEye"><circle cx="45" cy="50" r="6" fill="url(#gE)"/><circle cx="47" cy="48" r="1.7" fill="#fff"/><circle cx="0" cy="0" r="0"/></g><g class="bbEye"><circle cx="75" cy="50" r="6" fill="url(#gE)"/><circle cx="77" cy="48" r="1.7" fill="#fff"/><circle cx="0" cy="0" r="0"/></g></g><g filter="url(#fur)"><ellipse cx="60" cy="73" rx="19" ry="13" fill="#fff"/><circle cx="79" cy="73" r="5" fill="#fff"/><circle cx="77" cy="79" r="5" fill="#fff"/><circle cx="72" cy="83" r="5" fill="#fff"/><circle cx="64" cy="86" r="5" fill="#fff"/><circle cx="56" cy="86" r="5" fill="#fff"/><circle cx="48" cy="83" r="5" fill="#fff"/><circle cx="43" cy="79" r="5" fill="#fff"/><circle cx="41" cy="73" r="5" fill="#fff"/><circle cx="43" cy="67" r="5" fill="#fff"/><circle cx="48" cy="63" r="5" fill="#fff"/><circle cx="56" cy="60" r="5" fill="#fff"/><circle cx="64" cy="60" r="5" fill="#fff"/><circle cx="72" cy="63" r="5" fill="#fff"/><circle cx="77" cy="67" r="5" fill="#fff"/><circle cx="0" cy="0" r="0"/></g><ellipse class="spTongue" cx="60" cy="83" rx="6" ry="5" fill="#ff7d98"/><ellipse cx="60" cy="67" rx="11" ry="8" fill="url(#gK)"/><ellipse cx="56" cy="64" rx="3" ry="2" fill="#777"/><path d="M60 75v5M50 80q5 5 10 0q5 5 10 0" fill="none" stroke="#1d1b1c" stroke-width="1.8" stroke-linecap="round"/></g><path d="M38 93q22 12 44 0" fill="none" stroke="#e0453a" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="102" r="5" fill="#ffd166"/></svg>
+  </button>
+</div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), box = $('bb'), bot = $('bbBot');
+  const lines = [
+    "Woof! My name is Snoopu Bot!",
+    "Oh! We have a visitor. Welcome to Alan's digital space!",
+    "I was just reviewing Alan's portfolio. Let me show you around!",
+    "Woof! Did I say my name? It's Snoopu Bot!",
+    "Alan told me to keep this professional... Actually, never mind. I'm a puppy bot.",
+    "Snoopu Bot here! He keeps wanting to learn what's next."
+  ];
+  const sections = {
+    pet: "This is my room! Pet me, give me a treat, or ask me for a trick!",
+    skills: "Snoopu Bot says: this is where Alan's technical side comes in!",
+    projects: "Snoopu Bot's favourite section! Ideas turned into things that work.",
+    education: "Every developer has a starting point. Alan is still writing his next chapter.",
+    contact: "Well, well... you made it here. Why not say hello to Alan?"
+  };
+  const answers = {
+    "Who is Alan?": "A technology enthusiast with big ambitions.",
+    "Is Alan good?": "I'm contractually obligated to say yes. But his curiosity speaks for itself.",
+    "Can I hire Alan?": "Interesting! I think we should definitely talk about that."
+  };
+  let i = 0, typing, next, sound = false;
+  function say(text) {
+    clearInterval(typing); clearTimeout(next);
+    let n = 0; box.classList.add('talking');
+    typing = setInterval(() => {
+      $('bbText').textContent = text.slice(0, ++n);
+      if (n >= text.length) { clearInterval(typing); box.classList.remove('talking'); next = setTimeout(chat, 6000); }
+    }, 30);
+    if (sound && window.speechSynthesis) {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text), v = speechSynthesis.getVoices();
+      u.voice = v.find(x => /Samantha|Karen|Zira|Google UK English Female/i.test(x.name)) || null;
+      u.pitch = 1.7; u.rate = 1.08; speechSynthesis.speak(u);
+    }
+  }
+  function chat() { say(lines[i++ % lines.length]); }
+  bot.onclick = () => {
+    box.classList.remove('quiet'); chat();
+    bot.classList.add('hop'); setTimeout(() => bot.classList.remove('hop'), 700);
+    const h = document.createElement('span'), r = bot.getBoundingClientRect();
+    h.className = 'spHeart'; h.textContent = '♥'; h.style.left = r.left + r.width / 2 + 'px'; h.style.top = r.top + 'px';
+    document.body.appendChild(h); setTimeout(() => h.remove(), 1200);
+  };
+  $('bbHide').onclick = () => { box.classList.add('quiet'); clearTimeout(next); clearInterval(typing); if (window.speechSynthesis) speechSynthesis.cancel(); sound = false; $('bbSound').textContent = 'Sound off'; };
+  $('bbSound').onclick = e => { sound = !sound; e.target.textContent = sound ? 'Sound on' : 'Sound off'; if (sound) say("My name is Snoopu Bot!"); else if (window.speechSynthesis) speechSynthesis.cancel(); };
+  box.querySelectorAll('[data-q]').forEach(b => b.onclick = () => say(answers[b.dataset.q]));
+  addEventListener('mousemove', e => {
+    const r = bot.getBoundingClientRect(), x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 3, d = Math.hypot(x, y) || 1;
+    $('bbEyes').style.transform = `translate(${x / d * 5}px,${y / d * 4}px)`;
+  });
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !box.classList.contains('quiet')) say(sections[e.target.id]); }), { rootMargin: '-45% 0px -50% 0px' });
+  Object.keys(sections).forEach(id => $(id) && seen.observe($(id)));
+  /* Snoopu's own section */
+  const big = $('spBig');
+  big.innerHTML = bot.innerHTML.replace(/<defs>.*?<\/defs>/, '').replace('id="bbEyes"', '');
+  function yip() {
+    if (!sound) return;
+    const c = yip.c || (yip.c = new AudioContext());
+    [0, .18].forEach(t => {
+      const o = c.createOscillator(), g = c.createGain(), s = c.currentTime + t;
+      o.type = 'triangle'; o.frequency.setValueAtTime(500, s); o.frequency.exponentialRampToValueAtTime(1100, s + .07);
+      g.gain.setValueAtTime(.2, s); g.gain.exponentialRampToValueAtTime(.001, s + .14);
+      o.connect(g).connect(c.destination); o.start(s); o.stop(s + .15);
+    });
+  }
+  function fx(icon, cls, text) {
+    yip(); say(text);
+    big.classList.remove('hop', 'spin'); void big.offsetWidth; big.classList.add(cls);
+    const r = big.getBoundingClientRect();
+    for (let k = 0; k < 7; k++) {
+      const h = document.createElement('span'); h.className = 'spHeart'; h.textContent = icon;
+      h.style.left = r.left + Math.random() * r.width + 'px'; h.style.top = r.top + r.height * (.2 + Math.random() * .5) + 'px';
+      document.body.appendChild(h); setTimeout(() => h.remove(), 1200);
+    }
+  }
+  const acts = {
+    pet: () => fx('♥', 'hop', "Aww, that feels nice! Snoopu loves you!"),
+    treat: () => fx('🦴', 'hop', "Yummy! Nom nom nom. Thank you!"),
+    trick: () => fx('✨', 'spin', "Watch this! Snoopu spin!"),
+    voice: () => $('bbSound').click(),
+    tour: () => ['skills', 'projects', 'experience', 'education', 'achievements', 'contact'].forEach((id, k) =>
+      setTimeout(() => $(id).scrollIntoView({ behavior: 'smooth' }), k * 5000))
+  };
+  document.querySelectorAll('[data-act]').forEach(el => el.onclick = () => acts[el.dataset.act]());
+  if (innerWidth < 700) box.classList.add('quiet');
+  chat();
+})();
 </script>
 </body>
 </html>
