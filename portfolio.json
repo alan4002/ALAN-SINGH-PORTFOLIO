@@ -129,6 +129,20 @@
   ],
   "certifications": [
     {
+      "name": "Technology Job Simulation",
+      "issuer": "Deloitte (Forage)",
+      "year": "July 2025",
+      "link": "",
+      "image": "assets/certificates/deloitte-technology.jpg"
+    },
+    {
+      "name": "Data Analytics Job Simulation",
+      "issuer": "Deloitte (Forage)",
+      "year": "July 2025",
+      "link": "",
+      "image": "assets/certificates/deloitte-data-analytics.jpg"
+    },
+    {
       "name": "Cyber Security Essentials",
       "issuer": "Coursera",
       "year": "Nov 2023",
@@ -145,6 +159,13 @@
       "issuer": "IBM SkillsBuild",
       "year": "July 2023",
       "link": ""
+    },
+    {
+      "name": "Types of Cyber Security",
+      "issuer": "Great Learning Academy",
+      "year": "Oct 2022",
+      "link": "",
+      "image": "assets/certificates/great-learning-cyber-security.jpg"
     }
   ],
   "social": {
