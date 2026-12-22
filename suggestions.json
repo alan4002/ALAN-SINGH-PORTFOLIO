@@ -3,27 +3,27 @@
   "suggestions": [
     {
       "skill": "Linux",
-      "reason": "Frequently required for cloud operations, infrastructure administration, and quantitative development roles."
+      "reason": "Required across DevOps, infrastructure, and quant roles for administration, scripting, and system operations."
     },
     {
-      "skill": "Large Language Models (LLMs)",
-      "reason": "Crucial for emerging AI/ML roles focusing on generative AI, prompt engineering, and RAG architectures."
+      "skill": "Kubernetes & Docker",
+      "reason": "Heavily demanded in cloud engineering and backend roles for managing containerized application workloads."
     },
     {
-      "skill": "AWS",
-      "reason": "Leading cloud platform needed for deploying scalable web applications and hosting AI/ML pipelines."
+      "skill": "AWS / GCP",
+      "reason": "Crucial for elevating introductory cloud knowledge into production-level hosting and cloud service management."
     },
     {
-      "skill": "Kubernetes",
-      "reason": "Core container orchestration tool highlighted in cloud and DevOps infrastructure job specifications."
+      "skill": "LLMs & RAG",
+      "reason": "Frequently required in modern software and GenAI engineering roles to build intelligent search and automated pipelines."
     },
     {
-      "skill": "CI/CD",
-      "reason": "Essential for modern software delivery, pipeline automation, and production deployments across roles."
+      "skill": "CI/CD Pipelines",
+      "reason": "Automated deployment and testing practices (e.g., Jenkins, GitHub Actions) are vital in modern dev teams."
     },
     {
       "skill": "React",
-      "reason": "In-demand front-end framework often paired with Python and JavaScript for modern full-stack development."
+      "reason": "Widely sought after for modern full-stack positions requiring component-driven front-end engineering."
     }
   ]
 }

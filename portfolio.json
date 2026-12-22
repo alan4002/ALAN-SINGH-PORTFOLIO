@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate pursuing an MCA with practical experience in Python, JavaScript, SQL, and REST APIs. Skilled in full-stack web development, database management, and version control with Git, alongside introductory cloud fundamentals. Strong problem solver eager to contribute to scalable software engineering and cloud-focused projects.",
+  "intro": "BCA graduate and MCA student with hands-on skills in Python, JavaScript, SQL, and REST APIs. Experienced in full-stack web development, relational and NoSQL databases, and Git version control, complemented by foundational cloud knowledge. Detail-oriented problem solver focused on building reliable, scalable software solutions.",
   "skills": {
     "Programming": [
       "Python",
@@ -47,15 +47,15 @@
     ],
     "Soft skills": [
       "Problem-solving",
-      "Communication",
       "Collaboration",
+      "Communication",
       "Adaptability"
     ]
   },
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack web application built with Python, SQL, JavaScript, HTML, CSS, and Bootstrap. Features user authentication, medicine browsing, and a functional shopping cart with responsive design.",
+      "description": "Full-stack web application developed with Python, SQL, JavaScript, and Bootstrap. Implemented user authentication, dynamic medicine catalog browsing, and a responsive shopping cart backed by relational database queries.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Web platform developed using Python, SQL, JavaScript, and Bootstrap for venue booking and product orders. Includes a secure admin management panel and responsive user interface.",
+      "description": "Web platform built using Python, SQL, JavaScript, and Bootstrap. Features a responsive venue booking and product ordering system alongside a secure administrative panel for backend data management.",
       "tech": [
         "Python",
         "SQL",
