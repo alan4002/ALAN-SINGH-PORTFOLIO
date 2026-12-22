@@ -2,18 +2,29 @@ name: AI portfolio update
 
 on:
   schedule:
-    - cron: "30 0 * * *"      # every day at 6:00 AM India time
-  workflow_dispatch:           # manual "Run workflow" button
+    - cron: "30 0 * * *"    # 6:00 AM India time (main run)
+    - cron: "30 3 * * *"    # 9:00 AM recovery (skips if already done)
+    - cron: "30 7 * * *"    # 1:00 PM recovery
+    - cron: "30 12 * * *"   # 6:00 PM recovery
+  workflow_dispatch:         # manual "Run workflow" button
 
 permissions:
   contents: write
+  issues: write
+
+concurrency:
+  group: portfolio-update    # never two runs at the same time
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
       - name: Get your code
         uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}    # always the newest version
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -23,18 +34,39 @@ jobs:
       - name: Run the AI update script
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/update_portfolio.py
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_BACKUP_MODELS: ${{ vars.GEMINI_BACKUP_MODELS }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python -u scripts/update_portfolio.py
 
       - name: Save the changes to your website
         run: |
           python -m json.tool portfolio.json > /dev/null
+          python -m json.tool suggestions.json > /dev/null
           git config user.name "alan4002"
           git config user.email "158440292+alan4002@users.noreply.github.com"
-          git add portfolio.json suggestions.json
+          for f in portfolio.json suggestions.json automation_status.json backups; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
-            echo "Nothing to change today"
-          else
-            git commit -m "AI: daily portfolio update"
-            git pull --rebase
-            git push
+            echo "Git: nothing to commit"
+            exit 0
           fi
+          git commit -m "AI: daily portfolio update"
+          for attempt in 1 2 3; do
+            if ! git pull --rebase; then
+              git rebase --abort || true
+              echo "Git: you changed the same file during this run. A later run will try again."
+              exit 1
+            fi
+            if git push; then
+              echo "Git: pushed. Vercel will now redeploy your website."
+              exit 0
+            fi
+            sleep $((attempt * 10))
+          done
+          echo "Git: push failed"
+          exit 1
