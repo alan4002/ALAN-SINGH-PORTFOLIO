@@ -2,28 +2,28 @@
   "note": "Skills seen often in the job descriptions that are not on your portfolio. Advice only.",
   "suggestions": [
     {
-      "skill": "Large Language Models (LLMs)",
-      "reason": "Frequently requested in AI and generative AI job roles for building advanced applications."
+      "skill": "LLMs / Generative AI",
+      "reason": "Frequently required for AI engineering roles to build RAG pipelines, chatbots, and intelligent applications."
     },
     {
-      "skill": "Google Cloud Platform (GCP)",
-      "reason": "Common cloud platform requirement for modern infrastructure and deployment pipelines."
+      "skill": "Linux",
+      "reason": "Essential for cloud infrastructure, DevOps pipelines, system administration, and quantitative development roles."
     },
     {
-      "skill": "Kubernetes",
-      "reason": "Required tool for container orchestration, cluster management, and cloud deployments."
+      "skill": "Cloud Platforms (AWS / GCP)",
+      "reason": "High demand across full-stack, AI, and cloud roles for deploying production-ready scalable applications."
     },
     {
-      "skill": "Terraform",
-      "reason": "Standard tool for Infrastructure as Code (IaC) and automated environment provisioning."
+      "skill": "Kubernetes & Docker",
+      "reason": "Widely requested for container deployment, cluster management, and modern cloud application delivery."
     },
     {
-      "skill": "AWS",
-      "reason": "Widely used cloud platform mentioned across various cloud-first architecture roles."
+      "skill": "CI/CD & Terraform",
+      "reason": "Crucial for automated build pipelines, deployment automation, and infrastructure as code practices."
     },
     {
-      "skill": "Site Reliability Engineering",
-      "reason": "Core competency expected in application support and system stability roles."
+      "skill": "React / Angular",
+      "reason": "Popular modern frontend frameworks widely requested in full-stack web development job descriptions."
     }
   ]
 }
