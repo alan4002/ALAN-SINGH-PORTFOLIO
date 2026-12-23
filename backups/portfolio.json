@@ -12,15 +12,15 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, SQL, and REST APIs. Experienced in full-stack development using MySQL, Git, and responsive web design, along with foundational cloud knowledge. Eager to apply problem-solving and software engineering skills to build reliable applications.",
+  "intro": "BCA graduate and MCA student with strong foundations in Python, JavaScript, and REST APIs. Experienced in full-stack web development utilizing MySQL, Bootstrap, and Git / GitHub, along with cloud fundamentals. Eager to apply software engineering and problem-solving skills to build reliable, high-quality applications.",
   "skills": {
     "Programming": [
       "Python",
       "JavaScript",
       "C",
-      "Java",
       "HTML",
-      "CSS"
+      "CSS",
+      "Java"
     ],
     "Web": [
       "REST APIs",
@@ -47,15 +47,15 @@
     ],
     "Soft skills": [
       "Problem-solving",
-      "Collaboration",
       "Communication",
+      "Collaboration",
       "Adaptability"
     ]
   },
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack application built with Python, SQL, and JavaScript. Features dynamic catalog browsing, secure user login, and shopping cart functionality using Bootstrap for responsive design and relational database queries.",
+      "description": "Full-stack web application built with Python, JavaScript, SQL, and Bootstrap. Features user authentication, dynamic catalog browsing, and relational database queries for secure cart operations.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Responsive web platform developed using Python, SQL, and JavaScript. Includes venue booking and product ordering workflows supported by relational data handling and an administrative panel for management.",
+      "description": "Responsive full-stack platform developed with Python, SQL, JavaScript, and Bootstrap. Supports venue booking, product ordering, dynamic admin workflows, and structured database handling.",
       "tech": [
         "Python",
         "SQL",
