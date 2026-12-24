@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student with strong foundations in Python, JavaScript, and REST APIs. Experienced in full-stack web development utilizing MySQL, Bootstrap, and Git / GitHub, along with cloud fundamentals. Eager to apply software engineering and problem-solving skills to build reliable, high-quality applications.",
+  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, and REST APIs. Experienced in full-stack web development with MySQL, Bootstrap, and Git / GitHub, alongside cloud and database fundamentals. Eager to apply software engineering and problem-solving skills to build reliable applications.",
   "skills": {
     "Programming": [
       "Python",
@@ -24,8 +24,8 @@
     ],
     "Web": [
       "REST APIs",
-      "Responsive design",
-      "Bootstrap"
+      "Bootstrap",
+      "Responsive design"
     ],
     "Databases": [
       "MySQL",
