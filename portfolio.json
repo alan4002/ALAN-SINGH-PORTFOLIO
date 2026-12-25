@@ -12,20 +12,20 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, and REST APIs. Experienced in full-stack web development with MySQL, Bootstrap, and Git / GitHub, alongside cloud and database fundamentals. Eager to apply software engineering and problem-solving skills to build reliable applications.",
+  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, and REST APIs. Experienced in full-stack web development with MySQL, Bootstrap, and Git / GitHub, alongside cloud fundamentals and networking basics. Focused on problem-solving, collaboration, and building reliable applications.",
   "skills": {
     "Programming": [
       "Python",
       "JavaScript",
       "C",
+      "Java",
       "HTML",
-      "CSS",
-      "Java"
+      "CSS"
     ],
     "Web": [
       "REST APIs",
-      "Bootstrap",
-      "Responsive design"
+      "Responsive design",
+      "Bootstrap"
     ],
     "Databases": [
       "MySQL",
@@ -47,8 +47,8 @@
     ],
     "Soft skills": [
       "Problem-solving",
-      "Communication",
       "Collaboration",
+      "Communication",
       "Adaptability"
     ]
   },
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Responsive full-stack platform developed with Python, SQL, JavaScript, and Bootstrap. Supports venue booking, product ordering, dynamic admin workflows, and structured database handling.",
+      "description": "Responsive full-stack platform developed with Python, JavaScript, SQL, and Bootstrap. Supports venue booking, product ordering, dynamic admin workflows, and structured database handling.",
       "tech": [
         "Python",
         "SQL",
