@@ -3,27 +3,27 @@
   "suggestions": [
     {
       "skill": "Large Language Models (LLMs)",
-      "reason": "Core requirement in multiple AI engineering roles for building modern generative AI and RAG applications."
+      "reason": "Frequently requested in AI and generative AI engineering roles for building advanced applications."
     },
     {
-      "skill": "Linux",
-      "reason": "Frequently required for infrastructure, shell scripting, quantitative research, and systems administration."
+      "skill": "Google Cloud Platform (GCP)",
+      "reason": "Commonly required cloud platform for deploying and scaling modern cloud-native architectures."
     },
     {
       "skill": "Kubernetes",
-      "reason": "In high demand for cloud-native orchestration, container deployment, and modern microservices pipelines."
+      "reason": "Essential container orchestration tool heavily featured in cloud infrastructure and DevOps job descriptions."
+    },
+    {
+      "skill": "Terraform",
+      "reason": "Widely used Infrastructure as Code tool for automating cloud environments and provisioning."
     },
     {
       "skill": "AWS",
-      "reason": "Widely sought platform for deploying scalable cloud infrastructure, AI models, and backend applications."
+      "reason": "Major cloud service provider frequently mentioned across various data, AI, and software engineering roles."
     },
     {
-      "skill": "CI/CD",
-      "reason": "Essential for automating build, test, and deployment workflows across modern software engineering teams."
-    },
-    {
-      "skill": "React",
-      "reason": "A dominant frontend framework heavily requested for full-stack and modern web application roles."
+      "skill": "Site Reliability Engineering",
+      "reason": "Key discipline focused on system reliability, automation, and maintaining critical business applications."
     }
   ]
 }
