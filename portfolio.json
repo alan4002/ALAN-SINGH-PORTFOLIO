@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, and REST APIs. Experienced in full-stack web development with MySQL, Bootstrap, and Git / GitHub, alongside cloud fundamentals and networking basics. Focused on problem-solving, collaboration, and building reliable applications.",
+  "intro": "BCA graduate and MCA student with strong foundations in Python, JavaScript, and C, experienced in full-stack development, REST APIs, and relational databases like MySQL. Combines cloud and networking fundamentals with practical version control using Git / GitHub to build robust, collaborative software solutions.",
   "skills": {
     "Programming": [
       "Python",
@@ -24,8 +24,8 @@
     ],
     "Web": [
       "REST APIs",
-      "Bootstrap",
-      "Responsive design"
+      "Responsive design",
+      "Bootstrap"
     ],
     "Databases": [
       "MySQL",
@@ -33,8 +33,8 @@
     ],
     "Tools": [
       "Git / GitHub",
-      "VS Code",
-      "Postman"
+      "Postman",
+      "VS Code"
     ],
     "Other": [
       "Cloud fundamentals (introductory)",
@@ -55,7 +55,7 @@
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack web application built with Python, JavaScript, SQL, and Bootstrap. Features user authentication, dynamic catalog browsing, and relational database queries for secure cart operations.",
+      "description": "Full-stack web application built with Python, JavaScript, and SQL. Features user authentication, dynamic catalog browsing, and relational database queries with Bootstrap for a responsive UI.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Responsive full-stack platform developed with Python, JavaScript, SQL, and Bootstrap. Supports venue booking, product ordering, dynamic admin workflows, and structured database handling.",
+      "description": "Responsive platform developed with Python, JavaScript, and SQL. Manages venue booking, product ordering, and structured relational data workflows with an intuitive Bootstrap interface.",
       "tech": [
         "Python",
         "SQL",
