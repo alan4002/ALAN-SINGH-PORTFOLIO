@@ -24,8 +24,8 @@
     ],
     "Web": [
       "REST APIs",
-      "Responsive design",
-      "Bootstrap"
+      "Bootstrap",
+      "Responsive design"
     ],
     "Databases": [
       "MySQL",
@@ -33,8 +33,8 @@
     ],
     "Tools": [
       "Git / GitHub",
-      "Postman",
-      "VS Code"
+      "VS Code",
+      "Postman"
     ],
     "Other": [
       "Cloud fundamentals (introductory)",
