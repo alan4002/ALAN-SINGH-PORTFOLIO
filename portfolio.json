@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student with strong foundations in Python, JavaScript, and C, experienced in full-stack development, REST APIs, and relational databases like MySQL. Combines cloud and networking fundamentals with practical version control using Git / GitHub to build robust, collaborative software solutions.",
+  "intro": "BCA graduate and MCA student with practical experience in Python, JavaScript, and C. Skilled in building full-stack web applications, designing REST APIs, and working with MySQL. Possesses a solid grounding in cloud fundamentals, networking basics, and version control using Git / GitHub to deliver collaborative software solutions.",
   "skills": {
     "Programming": [
       "Python",
@@ -55,7 +55,7 @@
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack web application built with Python, JavaScript, and SQL. Features user authentication, dynamic catalog browsing, and relational database queries with Bootstrap for a responsive UI.",
+      "description": "Full-stack web application leveraging Python, JavaScript, and SQL. Features user authentication, dynamic product catalog browsing, and structured database queries with a responsive Bootstrap interface.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Responsive platform developed with Python, JavaScript, and SQL. Manages venue booking, product ordering, and structured relational data workflows with an intuitive Bootstrap interface.",
+      "description": "Web platform developed using Python, JavaScript, and SQL for venue booking and product ordering. Implements structured relational workflows and an administrative panel with a responsive Bootstrap UI.",
       "tech": [
         "Python",
         "SQL",

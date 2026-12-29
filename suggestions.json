@@ -3,27 +3,27 @@
   "suggestions": [
     {
       "skill": "Linux",
-      "reason": "Frequently required for cloud, DevOps, application support, and systems programming across multiple job roles."
+      "reason": "Standard OS environment required across cloud, cybersecurity, and quantitative engineering roles."
     },
     {
       "skill": "Large Language Models (LLMs)",
-      "reason": "Core requirement in modern AI/ML roles focusing on generative AI application development and RAG pipelines."
+      "reason": "Core requirement for emerging AI and GenAI roles in building intelligent applications."
     },
     {
       "skill": "Kubernetes",
-      "reason": "Highly demanded in cloud infrastructure and DevOps roles for container orchestration and cluster management."
-    },
-    {
-      "skill": "AWS",
-      "reason": "Consistently sought after for deploying, hosting, and managing scalable cloud services and AI workloads."
+      "reason": "Key container orchestration tool demanded in modern cloud platform and DevOps roles."
     },
     {
       "skill": "CI/CD",
-      "reason": "Crucial for automated software testing, deployment pipelines, and modern full-stack workflows."
+      "reason": "Automated pipelines are standard industry practice for reliable code deployment."
     },
     {
-      "skill": "React",
-      "reason": "Popular front-end framework frequently requested alongside Python and SQL for modern full-stack roles."
+      "skill": "RAG (Retrieval-Augmented Generation)",
+      "reason": "Widely sought for integrating external knowledge sources into enterprise GenAI systems."
+    },
+    {
+      "skill": "Terraform",
+      "reason": "Essential Infrastructure as Code tool widely adopted for managing cloud environments."
     }
   ]
 }
