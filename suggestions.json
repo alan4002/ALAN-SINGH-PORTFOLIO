@@ -2,28 +2,28 @@
   "note": "Skills seen often in the job descriptions that are not on your portfolio. Advice only.",
   "suggestions": [
     {
+      "skill": "Large Language Models (LLMs)",
+      "reason": "Crucial requirement across AI and GenAI roles for building intelligent applications, RAG, and automated pipelines."
+    },
+    {
       "skill": "Linux",
-      "reason": "Frequently required for cloud operations, server administration, and low-level development roles."
+      "reason": "Frequently required for modern cloud environments, infrastructure management, and quantitative systems."
     },
     {
       "skill": "Kubernetes",
-      "reason": "High demand in modern cloud-native and infrastructure roles for container orchestration."
-    },
-    {
-      "skill": "AWS",
-      "reason": "Widely requested cloud platform across full-stack, data, and machine learning positions."
-    },
-    {
-      "skill": "Large Language Models (LLMs)",
-      "reason": "Central requirement across several emerging AI engineering and generative AI job roles."
+      "reason": "Widely sought across cloud and DevOps roles for orchestrating, deploying, and managing containerized services."
     },
     {
       "skill": "CI/CD",
-      "reason": "Essential for automated testing and continuous deployment pipelines in software engineering."
+      "reason": "Essential for automated build, test, and deployment workflows within collaborative engineering teams."
     },
     {
-      "skill": "React",
-      "reason": "Prominent modern JavaScript frontend framework specified in full-stack job requirements."
+      "skill": "AWS",
+      "reason": "Top cloud platform frequently demanded for deploying backend applications, data workflows, and AI models."
+    },
+    {
+      "skill": "Terraform",
+      "reason": "Key Infrastructure as Code (IaC) tool standardly used to configure and manage multi-cloud infrastructure."
     }
   ]
 }

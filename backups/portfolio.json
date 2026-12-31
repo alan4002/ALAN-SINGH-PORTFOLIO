@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student with practical experience in Python, JavaScript, and C. Skilled in building full-stack web applications, designing REST APIs, and working with MySQL. Possesses a solid grounding in cloud fundamentals, networking basics, and version control using Git / GitHub to deliver collaborative software solutions.",
+  "intro": "BCA graduate and MCA student with hands-on skills in Python, JavaScript, C, and REST APIs. Experienced in building full-stack applications with MySQL databases and responsive interfaces. Possesses a foundational understanding of cloud concepts, networking, and version control with Git / GitHub to support collaborative software engineering.",
   "skills": {
     "Programming": [
       "Python",
@@ -55,7 +55,7 @@
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack web application leveraging Python, JavaScript, and SQL. Features user authentication, dynamic product catalog browsing, and structured database queries with a responsive Bootstrap interface.",
+      "description": "Full-stack web application built with Python, JavaScript, and SQL. Implemented user authentication, shopping cart workflows, and dynamic catalog browsing backed by relational database queries and a responsive Bootstrap UI.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Web platform developed using Python, JavaScript, and SQL for venue booking and product ordering. Implements structured relational workflows and an administrative panel with a responsive Bootstrap UI.",
+      "description": "Web platform developed with Python, JavaScript, and SQL for venue booking and product ordering. Features structured relational database management, an administrative management panel, and a responsive interface designed with Bootstrap.",
       "tech": [
         "Python",
         "SQL",
