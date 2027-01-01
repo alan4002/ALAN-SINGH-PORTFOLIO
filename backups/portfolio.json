@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student with hands-on skills in Python, JavaScript, C, and REST APIs. Experienced in building full-stack applications with MySQL databases and responsive interfaces. Possesses a foundational understanding of cloud concepts, networking, and version control with Git / GitHub to support collaborative software engineering.",
+  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, C, and relational databases. Experienced in building full-stack applications with REST APIs and responsive UIs. Holds foundational knowledge of cloud concepts, networking basics, and version control using Git / GitHub to collaborate effectively on software engineering teams.",
   "skills": {
     "Programming": [
       "Python",
@@ -55,7 +55,7 @@
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack web application built with Python, JavaScript, and SQL. Implemented user authentication, shopping cart workflows, and dynamic catalog browsing backed by relational database queries and a responsive Bootstrap UI.",
+      "description": "Full-stack web application developed with Python, JavaScript, and SQL. Features user authentication, shopping cart workflows, dynamic catalog browsing with relational database queries, and a responsive Bootstrap front end.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Web platform developed with Python, JavaScript, and SQL for venue booking and product ordering. Features structured relational database management, an administrative management panel, and a responsive interface designed with Bootstrap.",
+      "description": "Event booking and product ordering platform built using Python, JavaScript, and SQL. Implemented structured relational database management, administrative panel features, and a responsive user interface with Bootstrap.",
       "tech": [
         "Python",
         "SQL",

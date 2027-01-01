@@ -12,7 +12,7 @@
   "phone": "+91 88512 26611",
   "profileImage": "assets/profile.jpg",
   "resume": "",
-  "intro": "BCA graduate and MCA student skilled in Python, JavaScript, C, and relational databases. Experienced in building full-stack applications with REST APIs and responsive UIs. Holds foundational knowledge of cloud concepts, networking basics, and version control using Git / GitHub to collaborate effectively on software engineering teams.",
+  "intro": "BCA graduate and MCA student with strong foundations in Python, JavaScript, C, and relational databases. Experienced in building full-stack applications with REST APIs and responsive interfaces. Familiar with cloud fundamentals, networking basics, and Git, eager to apply software engineering and problem-solving skills to real-world systems.",
   "skills": {
     "Programming": [
       "Python",
@@ -55,7 +55,7 @@
   "projects": [
     {
       "name": "Medicine Website",
-      "description": "Full-stack web application developed with Python, JavaScript, and SQL. Features user authentication, shopping cart workflows, dynamic catalog browsing with relational database queries, and a responsive Bootstrap front end.",
+      "description": "Full-stack web app built with Python, JavaScript, and SQL. Features secure user authentication, dynamic catalog queries via relational databases, shopping cart flows, and a responsive Bootstrap UI.",
       "tech": [
         "HTML",
         "CSS",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Wedding Point",
-      "description": "Event booking and product ordering platform built using Python, JavaScript, and SQL. Implemented structured relational database management, administrative panel features, and a responsive user interface with Bootstrap.",
+      "description": "Event booking and ordering platform developed with Python, JavaScript, and SQL. Features structured relational database management, administrative panel workflows, and a responsive Bootstrap interface.",
       "tech": [
         "Python",
         "SQL",
